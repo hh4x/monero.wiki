@@ -1,0 +1,1 @@
+Privacy is important. Monero's main purpose is privacy. Monero is _Private Digital Currency_. Monero is fast.
