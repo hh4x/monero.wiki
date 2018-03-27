@@ -1,1 +1,1 @@
-Welcome to the monero wiki! I have no connection with developers of **Monero** at this time. And this project made of a fan_s_ of Monero.
+Welcome to the monero wiki! I have no connection with developers of **Monero** at this time. And this project made of a fans of Monero.
